@@ -55,6 +55,8 @@ parameters: none.
 
 example: ```lftp -e "quote TID;quit" 192.168.1.71```
 
+here is a python script which will download a zip of the save data of a game once it has closed https://gist.github.com/ITotalJustice/17f1239d645978ddbaa77096455d6788.
+
 ## TIDS (List all title ids)
 
 Lists all title ids (tids).
