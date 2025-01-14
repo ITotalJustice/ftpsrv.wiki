@@ -63,7 +63,7 @@ Lists all title ids (tids).
 
 parameters: none.
 
-example: ```lftp -e "quote TID;quit" 192.168.1.71```
+example: ```lftp -e "quote TIDS;quit" 192.168.1.71```
 
 ## TRMT (Terminate title id)
 
